@@ -9,9 +9,9 @@ Merit installs three new tables to the app:
 3. `badges_sashes` is a relation table between Badges and "meritable" resources. There's only one join model per app, no matter how many meritable resources it has, thanks to the `Sash` model. Sash indirection should be invisible for the application, and should not be used.
 4. It also adds new attributes on each resource: `points`, `sash_id` and `level`.
 
-## Where is the badges info stored?
+## Where is badges data stored?
 
-No. Badges data is stored in `config/initializers/merit.rb` using [ambry](https://github.com/norman/ambry). It's ActiveModel compliant, so it has very few differences to a "normal" ActiveRecord relation.
+Badges data is stored in `config/initializers/merit.rb` using [ambry](https://github.com/norman/ambry). Ambry is ActiveModel compliant, so it has very few differences to a "normal" ActiveRecord relation.
 
 For instance, calling `badges` on an object will return an `Ambry::Mapper`, over which you may call `each` as with any array, or just convert it to an array with `to_a` (`user.badges.to_a`).
 
