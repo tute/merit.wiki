@@ -1,7 +1,20 @@
-Questions to be answered:
+# FAQ
 
-* What exactly the migration tables are meant for?
-* Is a separate Badge table needed?
-* Where is the badges info stored? Example of how to retrieve users badges.
-* Is there a way to send a flash message on badge grant?
-* Explain: ":model_name (string) define controller's name if it differs from the model (like RegistrationsController for User model)."
+## What is each migration/DB-table meant for?
+
+Merit installs three new tables to the app:
+
+1. `merit_actions` is meant for internal merit usage. It is the log of "meritable" actions and who triggered them, so that then it can compute per action if points or a badge is to be granted to someone.
+2. `sashes` defines the Sash model, which has a one-to-one relationship with your "meritable" resources. It has some internally used methods, and it avoids join models per "meritable" resource.
+3. `badges_sashes` is a relation table between Badges and "meritable" resources. There's only one join model per app, no matter how many meritable resources it has, thanks to the `Sash` model.
+4. It also adds new attributes on each resource: `points`, `sash_id` and `level`.
+
+## Where is the badges info stored?
+
+No. Badges data is stored in `config/initializers/merit.rb` using [ambry](https://github.com/norman/ambry). It's ActiveModel compliant, so it has very few differences to a "normal" ActiveRecord relation.
+
+For instance, calling `badges` on an object will return an `Ambry::Mapper`, over which you may call `each` as with any array, or just convert it to an array with `to_a` (`user.badges.to_a`).
+
+## Is there a way to send a flash message on badge grant?
+
+TO-DO.
