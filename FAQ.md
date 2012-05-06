@@ -1,4 +1,4 @@
-# FAQ
+# Frequently Asked Questions
 
 ## What is each migration/DB-table meant for?
 
