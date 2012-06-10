@@ -17,4 +17,4 @@ For instance, calling `badges` on an object will return an `Ambry::Mapper`, over
 
 ## Is there a way to send a flash message on badge grant?
 
-TO-DO.
+Not yet. See https://github.com/tute/merit/issues/7
