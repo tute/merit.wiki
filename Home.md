@@ -29,4 +29,4 @@ If badges are stored in a DB table, and app is deployed without synchronizing th
 
 Badges tend to be a stable piece of information, and, as the app's stability depend on it, makes much more sense to have that data in code, sourced controlled. If you change merit rules badges you are changing code, and so you change badges data there as well.
 
-ambry is a small library which provides a nice interface to the store of this kind of objects which are not code but neither harmless data. It also provides validations and nice filtering syntax.
+ambry is a small library which provides a nice interface to the store of this kind of objects, which are not code but neither harmless data. It also provides validations and nice filtering syntax.
