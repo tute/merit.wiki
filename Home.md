@@ -2,6 +2,12 @@
 
 # Frequently Asked Questions
 
+## Is there a way to send a flash message on badge grant?
+
+Not yet. See https://github.com/tute/merit/issues/7
+
+## [How to grant badges on user registration using DeviseNew Page Edit Page Page History](https://github.com/tute/merit/wiki/How-to-grant-badges-on-user-registration-using-Devise).
+
 ## What is each migration/DB-table meant for?
 
 Merit installs three new tables to the app:
@@ -16,7 +22,3 @@ Merit installs three new tables to the app:
 Badges data is stored in `config/initializers/merit.rb` using [ambry](https://github.com/norman/ambry). Ambry is ActiveModel compliant, so it has very few differences to a "normal" ActiveRecord relation.
 
 For instance, calling `badges` on an object will return an `Ambry::Mapper`, over which you may call `each` as with any array, or just convert it to an array with `to_a` (`user.badges.to_a`).
-
-## Is there a way to send a flash message on badge grant?
-
-Not yet. See https://github.com/tute/merit/issues/7
