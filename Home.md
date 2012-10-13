@@ -8,6 +8,8 @@ Not yet. See https://github.com/tute/merit/issues/7
 
 ## [How to grant badges on user registration using Devise](https://github.com/tute/merit/wiki/How-to-grant-badges-on-user-registration-using-Devise)
 
+## [How to implement notifications for users on new badges](https://github.com/tute/merit/wiki/How-to-implement-notifications-for-users-on-new-badges)
+
 ## Where is badges data stored?
 
 Badges data is stored in `config/initializers/merit.rb` using [ambry](https://github.com/norman/ambry). Ambry is ActiveModel compliant, so it has very few differences to a "normal" ActiveRecord relation.
