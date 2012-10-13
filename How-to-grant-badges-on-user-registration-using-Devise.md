@@ -1,27 +1,27 @@
 1- Define the badge in `config/initializers/merit.rb`:
 
-````ruby
+```ruby
 Badge.create!({
   :id => 1,
   :name => 'just-registered'
 })
-````
+```
 
 2- Add to `app/models/merit/badge_rules.rb`:
 
-````ruby
+```ruby
 grant_on 'registrations#create', :badge => 'just-registered', :model_name => 'User'
-````
+```
 
 3- Override Devise `RegistrationsController`. Add in the `devise_for` call in `config/routes.rb`:
 
-````ruby
+```ruby
 devise_for :users, :controllers => { :registrations => 'users/registrations' }
-````
+```
 
 4- Add a file `app/controllers/users/registrations_controller.rb`:
 
-````ruby
+```ruby
 class Users::RegistrationsController < Devise::RegistrationsController
   def create
     @user = build_resource # Needed for Merit
@@ -33,6 +33,6 @@ class Users::RegistrationsController < Devise::RegistrationsController
     super
   end
 end
-````
+```
 
 Done!
