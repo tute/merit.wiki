@@ -11,6 +11,8 @@ class BadgesSashObserver < ActiveRecord::Observer
 
     # Notifier is a mailer in the app, and has a badge_granted view
     Notifier.badge_granted(badge_sash.badge_id, user.id).deliver
+
+    # And whatever else your app uses for sending notifications!
   end
 end
 ```
