@@ -2,10 +2,6 @@
 
 # Frequently Asked Questions
 
-## Is there a way to send a flash message on badge grant?
-
-Not yet. See https://github.com/tute/merit/issues/7
-
 ## [How to grant badges on user registration using Devise](https://github.com/tute/merit/wiki/How-to-grant-badges-on-user-registration-using-Devise)
 
 ## [How to implement notifications for users on new badges](https://github.com/tute/merit/wiki/How-to-implement-notifications-for-users-on-new-badges)
