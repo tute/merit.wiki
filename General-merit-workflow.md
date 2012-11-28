@@ -4,8 +4,6 @@ _This is an explanation of how does merit process reputation starting from an HT
 
 2. Controller `after_filter` tells `MeritAction` class to process it's unprocessed activity (will typically be the newly created `merit_action`). It can be done synchronously (default) or as a background job.
 
-2. `merit_action` asks to it's related `rules` (there may be more than one that apply) to grant badges and points if apply.
-
-3. Each `rule` grants (or removes) badges or points from it's related meritable resource according to conditions defined by the application[1].
+3. `merit_action` asks a `judge` to grant reputation. The `judge` will grant or remove badges and points from it's sash according to conditions defined by the application[1].
 
 [1] Reputation rules are set in the application via the DSL defined in files `rules_{badge|points|rank}_methods.rb`
