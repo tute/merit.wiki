@@ -2,7 +2,7 @@ _This is an explanation of how does merit process reputation starting from an HT
 
 1. Merit sets an application-wide `after_filter`, which creates a `merit_action` for the request if that controller/action pair has associated rules.
 
-2. Controller `after_filter` tells `MeritAction` class to process it's unprocessed activity (this will typically be the newly created `merit_action`). It can be done synchronously (default) or as a background job.
+2. Controller `after_filter` tells `MeritAction` class to process it's unprocessed activity (will typically be the newly created `merit_action`). It can be done synchronously (default) or as a background job.
 
 2. `merit_action` asks to it's related `rules` (there may be more than one that apply) to grant badges and points if apply.
 
