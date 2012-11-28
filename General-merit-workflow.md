@@ -6,6 +6,6 @@ _This is an explanation of how does merit process reputation starting from an HT
 
 3. `merit_action` asks a `judge` to grant reputation, given the sash and rule in question.
 
-4. The `judge` will grant or remove badges and points from it's sash according to the `rule`[1].
+4. The `judge` will grant or remove badges and points from it's `sash` according to `rule`[1] conditions.
 
 [1] Reputation rules are set in the application via the DSL defined in files `rules_{badge|points|rank}_methods.rb`
