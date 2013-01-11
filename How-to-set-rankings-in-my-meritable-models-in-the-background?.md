@@ -6,4 +6,6 @@ task :daily_cron_job => :environment do
 end
 ```
 
-Then run `rake daily_cron_job` as part of a daily cron job (or hourly, ow however you need), and it will compute rankings regularly. They are separated because rankings changes/computing tend to need more information, that would take too long to compute as part of an HTTP request.
+Then run `rake daily_cron_job` as part of a daily cron job (or hourly, ow however you need), and it will compute rankings regularly.
+
+They run in the background because rankings changes are ran on the a whole database scope and not only on some entries, and because they tend to need more information/computing that would take too long to compute as part of an HTTP request.
