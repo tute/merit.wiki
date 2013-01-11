@@ -1,6 +1,5 @@
-Rank rules can be run in the background, for instance running a small rake task as part of a cron job:
+Rank rules can be run in the background, for instance running a small rake task as part of a cron job. Create a file `lib/tasks/cron.rake` like:
 
-`lib/tasks/cron.rake`
 ```ruby
 task :daily_cron_job => :environment do
   Merit::RankRules.new.check_rank_rules
