@@ -6,6 +6,8 @@
 
 ## [How to implement notifications for users on new badges](https://github.com/tute/merit/wiki/How-to-implement-notifications-for-users-on-new-badges)
 
+## [How to set rankings in my meritable models in the background?](https://github.com/tute/merit/wiki/How-to-set-rankings-in-my-meritable-models-in-the-background%3F)
+
 ## Where is badges data stored?
 
 Badges data is stored in `config/initializers/merit.rb` using [ambry](https://github.com/norman/ambry). Ambry is ActiveModel compliant, so it has very few differences to a "normal" ActiveRecord relation.
