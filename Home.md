@@ -22,14 +22,4 @@ Badges tend to be a stable piece of information, and, as the app's stability dep
 
 ambry is a small library which provides a nice interface to the store of this kind of objects, which are not code but neither harmless data. It also provides validations and nice filtering syntax.
 
-## What is each migration/DB-table meant for? On merit internals:
-
-Merit installs three new tables to the app:
-
-1. `merit_actions` is meant for internal merit usage. It is the log of "meritable" actions and who triggered them, so that then it can compute per action if points or a badge is to be granted to someone.
-2. `sashes` defines the Sash model, which has a one-to-one relationship with your "meritable" resources. It has some internally used methods, and it avoids join models.
-3. `badges_sashes` is a relation table between Badges and "meritable" resources. There's only one join model per app, no matter how many meritable resources it has, thanks to the `Sash` model. Sash indirection should be invisible for the application, and should not be used.
-4. `merit_score_points` holds an entry for each point granting/removing, with a `num_points` integer and an optional `log` string. They belong to `merit_scores` which is an indirection between meritable resources and points, meant to hold (still to do) different categories for which a meritable resource may be scored.
-4. It also adds new attributes on each resource: `sash_id` and `level`.
-
 ## [How does merit work? (Explanation for developers)](https://github.com/tute/merit/wiki/General-merit-workflow)
