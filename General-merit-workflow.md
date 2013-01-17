@@ -12,7 +12,7 @@ _This is an explanation of how does merit process reputation starting from an HT
 
 # What is each migration/DB-table meant for? On merit internals:
 
-Merit installs three new tables to the app:
+Merit installs following tables to the app:
 
 1. `merit_actions` is meant for internal merit usage. It is the log of "meritable" actions and who triggered them, so that then it can compute per action if points or a badge is to be granted to someone.
 2. `sashes` defines the Sash model, which has a one-to-one relationship with your "meritable" resources. It has some internally used methods, and it avoids join models.
