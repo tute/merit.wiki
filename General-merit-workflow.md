@@ -22,4 +22,4 @@ Merit installs following tables to the app:
 
 ### Class diagram
 
-![Model diagram](http://yuml.me/diagram/scruffy;dir:LR;/class/// Cool Class Diagram, [Sash]1-N[Merit::Score], [Merit::Score]1-N[Merit::ScorePoint], [Sash]1-N[BadgesSash], [BadgesSash]M-1[Badge], [has_merit App Model]1-1[Sash])
+![Model diagram](http://yuml.me/diagram/scruffy;dir:LR;/class///%20Cool%20Class%20Diagram,%20[Sash]1-N[Merit::Score],%20[Merit::Action],%20[Merit::Score]1-N[Merit::ScorePoint],%20[Sash]1-N[BadgesSash],%20[BadgesSash]M-1[Badge],%20[has_merit%20App%20Model]1-1[Sash])
