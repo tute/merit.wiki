@@ -19,3 +19,7 @@ Merit installs following tables to the app:
 3. `badges_sashes` is a relation table between Badges and "meritable" resources. There's only one join model per app, no matter how many meritable resources it has, thanks to the `Sash` model. Sash indirection should be invisible for the application, and should not be used.
 4. `merit_score_points` holds an entry for each point granting/removing, with a `num_points` integer and an optional `log` string. They belong to `merit_scores` which is an indirection between meritable resources and points, meant to hold (still to do) different categories for which a meritable resource may be scored.
 4. It also adds new attributes on each resource: `sash_id` and `level`.
+
+## Class diagram
+
+![Model diagram](http://yuml.me/diagram/scruffy;dir:LR;/class/// Cool Class Diagram, [Sash]1-N[Merit::Score], [Merit::Score]1-N[Merit::ScorePoint], [Sash]1-N[BadgesSash], [BadgesSash]M-1[Badge], [Meritable App Model]1-1[Sash])
