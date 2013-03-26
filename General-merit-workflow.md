@@ -22,4 +22,4 @@ Merit installs following tables to the app:
 
 ### Models diagram
 
-![Model diagram](http://yuml.me/diagram/scruffy;dir:LR;/class/[Merit::Action], [Sash]1-N[Merit::Score], [Merit::Score]++1-N[Merit::Score::Point], [Sash]1-N[BadgesSash], [BadgesSash]M-1[Badge], [has_merit App Model]1-1[Sash])
+![Model diagram](http://yuml.me/diagram/scruffy;dir:LR;/class/[Merit::Action], [Merit::Sash]1-N[Merit::Score], [Merit::Score]++1-N[Merit::Score::Point], [Merit::Sash]1-N[Merit::BadgesSash], [Merit::BadgesSash]M-1[Merit::Badge], [has_merit App Model]1-1[Merit::Sash])
