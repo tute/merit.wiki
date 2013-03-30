@@ -6,7 +6,7 @@ _This is an explanation of how does merit process reputation starting from an HT
 
 3. `merit_action` asks a `judge` to grant reputation, given the sash and rule in question.
 
-4. The `judge` will grant or remove badges and points from it's `sash` according to `rule`[1] conditions.
+4. The `judge` will grant or remove badges and points from it's `sash` according to `rule`[1] conditions, logging all it's activity.
 
 [1] Reputation rules are set in the application via the DSL defined in files `rules_{badge|points|rank}_methods.rb`
 
@@ -19,6 +19,7 @@ Merit installs following tables to the app:
 3. `badges_sashes` is a relation table between Badges and "meritable" resources. There's only one join model per app, no matter how many meritable resources it has, thanks to the `Sash` model. Sash indirection should be invisible for the application, and should not be used.
 4. `merit_score_points` holds an entry for each point granting/removing, with a `num_points` integer and an optional `log` string. They belong to `merit_scores` which is an indirection between meritable resources and points, meant to hold (still to do) different categories for which a meritable resource may be scored.
 4. It also adds new attributes on each resource: `sash_id` and `level`.
+5. `merit_activity_log` is a join model between `merit_actions`, and `badges_sashes` and `merit_score_points`, which encodes which reputation was changed pero each action. Through database relations one can reconstruct every change to every sash per action triggered on the app.
 
 
 ### Models diagram (~> 1.5.0)
