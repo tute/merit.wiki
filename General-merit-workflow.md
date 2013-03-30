@@ -20,6 +20,10 @@ Merit installs following tables to the app:
 4. `merit_score_points` holds an entry for each point granting/removing, with a `num_points` integer and an optional `log` string. They belong to `merit_scores` which is an indirection between meritable resources and points, meant to hold (still to do) different categories for which a meritable resource may be scored.
 4. It also adds new attributes on each resource: `sash_id` and `level`.
 
-### Models diagram
+### Models diagram (~> 1.4.0)
 
 ![Model diagram](http://yuml.me/diagram/scruffy;dir:LR;/class/[Merit::Action], [Merit::Sash]1-N[Merit::Score], [Merit::Score]++1-N[Merit::Score::Point], [Merit::Sash]1-N[Merit::BadgesSash], [Merit::BadgesSash]M-1[Merit::Badge], [has_merit App Model]1-1[Merit::Sash])
+
+### Models diagram (~> 1.5.0)
+
+![Model diagram](http://yuml.me/diagram/scruffy;dir:LR;/class/[Merit::Action]1-L[Merit::ActivityLog], [Merit::BadgesSash]1-N[Merit::ActivityLog], [Merit::Score::Point]1-M[Merit::ActivityLog], [Merit::Sash]1-N[Merit::Score], [Merit::Score]++1-N[Merit::Score::Point], [Merit::Sash]1-N[Merit::BadgesSash], [Merit::BadgesSash]M-1[Merit::Badge], [has_merit App Model]1-1[Merit::Sash])
