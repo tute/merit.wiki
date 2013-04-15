@@ -8,6 +8,10 @@
 
 ## [How to set rankings in my meritable models in the background?](https://github.com/tute/merit/wiki/How-to-set-rankings-in-my-meritable-models-in-the-background%3F)
 
+## How to recompute reputation for users after rules change
+
+See http://stackoverflow.com/questions/15793547/can-the-merit-gem-recalculate-reputation-and-re-evaluate-badges-and-ranks/15994487#15994487
+
 ## Where is badges data stored?
 
 Badges data is stored in `config/initializers/merit.rb` using [ambry](https://github.com/norman/ambry). Ambry is ActiveModel compliant, so it has very few differences to a "normal" ActiveRecord relation.
