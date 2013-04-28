@@ -2,6 +2,8 @@
 
 ```ruby
 class BadgesSashObserver < ActiveRecord::Observer
+  observe Merit::BadgesSash
+
   # A badge_sash has badge_id and sash_id foreign keys
   def after_create(badge_sash)
     # In this case the User model has a `has_merit` call,
