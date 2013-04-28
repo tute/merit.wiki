@@ -2,15 +2,13 @@
 
 ```ruby
 class BadgesSashObserver < ActiveRecord::Observer
-  # A badge_sash has a badge_id, sash_id,
-  # and a notified boolean attribute which is false by default
+  # A badge_sash has badge_id and sash_id foreign keys
   def after_create(badge_sash)
     # In this case the User model has a `has_merit` call,
     # and so has a sash_id foreign key
     user = User.find_by_sash_id(badge_sash.sash_id)
 
-    # Notifier is a mailer in the app, and has a badge_granted view
-    Notifier.badge_granted(badge_sash.badge_id, user.id).deliver
+    MyAppMailer.badge_granted(badge_sash.badge_id, user.id).deliver
 
     # And whatever else your app uses for sending notifications!
   end
