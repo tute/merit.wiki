@@ -6,7 +6,7 @@
 
 ## [How to implement notifications for users on new badges](https://github.com/tute/merit/wiki/How-to-implement-notifications-for-users-on-new-badges)
 
-## [How to set rankings in my meritable models in the background?](https://github.com/tute/merit/wiki/How-to-set-rankings-in-my-meritable-models-in-the-background%3F)
+## [How to set rankings in my meritable models in the background?](https://github.com/tute/merit/wiki/How-to-set-rankings-(and-reputation-in-general)-in-the-background%3F)
 
 ## How to recompute reputation for users after rules change
 
