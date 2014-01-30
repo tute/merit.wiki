@@ -1,3 +1,7 @@
+NOTE: This is changed after merit got Observers notifications. It will also keep track of point changes, and it's a public API. Please refer to: https://github.com/tute/merit#getting-notified-when-reputation-changes. 
+
+***
+
 [Active Record Observers](http://guides.rubyonrails.org/active_record_validations_callbacks.html#observers) are the tool for the job. You may add your notifications logic in a file named `app/models/badges_sash_observer.rb`. Follows a working example:
 
 ```ruby
