@@ -1,4 +1,4 @@
-NOTE: This is changed after merit got Observers notifications. It will also keep track of point changes, and it's a public API. Please refer to: https://github.com/tute/merit#getting-notified-when-reputation-changes. 
+NOTE: This is changed after merit got Observers notifications. It will also keep track of point changes, and it's a public API. Please refer to: https://github.com/tute/merit#getting-notifications. 
 
 ***
 
