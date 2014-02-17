@@ -1,6 +1,4 @@
-# Merit
-
-# Frequently Asked Questions
+# Merit - FAQ
 
 ## [How to grant badges on user registration using Devise](https://github.com/tute/merit/wiki/How-to-grant-badges-on-user-registration-using-Devise)
 
