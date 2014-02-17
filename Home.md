@@ -1,4 +1,4 @@
-# Merit - FAQ
+# Merit
 
 ## [How to grant badges on user registration using Devise](https://github.com/tute/merit/wiki/How-to-grant-badges-on-user-registration-using-Devise)
 
@@ -6,19 +6,19 @@
 
 Please refer to: https://github.com/tute/merit#getting-notifications.
 
-## [How to set rankings in my meritable models in the background?](https://github.com/tute/merit/wiki/How-to-set-rankings-%28and-reputation-in-general%29-in-the-background%3F)
+## [How to set rankings in my meritable models in the background](https://github.com/tute/merit/wiki/How-to-set-rankings-%28and-reputation-in-general%29-in-the-background%3F)
 
 ## How to recompute reputation for users after rules change
 
 See http://stackoverflow.com/questions/15793547/can-the-merit-gem-recalculate-reputation-and-re-evaluate-badges-and-ranks/15994487#15994487
 
-## Where is badges data stored?
+## Where is badges data stored
 
 Badges data is stored in `config/initializers/merit.rb` using [ambry](https://github.com/norman/ambry). Ambry is ActiveModel compliant, so it has very few differences to a "normal" ActiveRecord relation.
 
 For instance, calling `badges` on an object will return an `Ambry::Mapper`, over which you may call `each` as with any array, or just convert it to an array with `to_a` (`user.badges.to_a`).
 
-## Why not store badges in the database?
+## Why not store badges in the database
 
 If badges are stored in a DB table, and app is deployed without synchronizing the badges data with the server's, it will raise an exception for badge not found, or methods called from `merit` on `nil`. Having the app rely on DB entries makes it weak and error prone. `badges` table would have to be exactly the same for all developers/instances of the app, which is awckward.
 
