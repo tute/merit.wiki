@@ -51,11 +51,13 @@ You could use it like:
 ```ruby
 # List top 10 scored users in the last month
 Merit::Score.top_scored
+# =>  [{"user_id"=>2, "sum_points"=>5}, {"user_id"=>1, "sum_points"=>1}]
 
 # List top 25 scored lists in the last week
 Merit::Score.top_scored(
-  table_name: :lists,
+  # table_name: :lists, # if a List was granted points instead of a User
   since_date: 1.week.ago,
   limit: 25
 )
+# =>  [{"user_id"=>2, "sum_points"=>5}, {"user_id"=>1, "sum_points"=>1}, ...]
 ```
