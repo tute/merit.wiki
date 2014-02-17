@@ -2,7 +2,9 @@
 
 ## [How to grant badges on user registration using Devise](https://github.com/tute/merit/wiki/How-to-grant-badges-on-user-registration-using-Devise)
 
-## [How to implement notifications for users on new badges](https://github.com/tute/merit/wiki/How-to-implement-notifications-for-users-on-new-badges)
+## How to implement notifications for users on new badges
+
+Please refer to: https://github.com/tute/merit#getting-notifications.
 
 ## [How to set rankings in my meritable models in the background?](https://github.com/tute/merit/wiki/How-to-set-rankings-%28and-reputation-in-general%29-in-the-background%3F)
 
