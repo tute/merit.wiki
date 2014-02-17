@@ -5,12 +5,14 @@ with following contents:
 
 ```ruby
 module Merit
-  class Score
+  class Score < ActiveRecord::Base
     # Meant to display a leaderboard. Accepts options :table_name (users by
     # default), :since_date (1.month.ago by default) and :limit (10 by
     # default).
     #
     # It lists top 10 scored objects in the last month by default.
+    #
+    # This is a postgresql snippet, you may need to tweak it for other ORMs.
     def self.top_scored(options = {})
       options[:table_name] ||= :users
       options[:since_date] ||= 1.month.ago
