@@ -1,10 +1,10 @@
 1- Define the badge in `config/initializers/merit.rb`:
 
 ```ruby
-Badge.create!({
-  :id => 1,
-  :name => 'just-registered'
-})
+Badge.create!(
+  id: 1,
+  name: 'just-registered'
+)
 ```
 
 2- Add to `app/models/merit/badge_rules.rb`:
@@ -16,7 +16,7 @@ grant_on 'registrations#create', :badge => 'just-registered', :model_name => 'Us
 3- Override Devise `RegistrationsController`. Add in the `devise_for` call in `config/routes.rb`:
 
 ```ruby
-devise_for :users, :controllers => { :registrations => 'users/registrations' }
+devise_for :users, controllers: { registrations: 'users/registrations' }
 ```
 
 4- Add a file `app/controllers/users/registrations_controller.rb`:
