@@ -36,3 +36,7 @@ end
 ```
 
 Done!
+
+____
+
+Note that this works if user is not required to confirm it's account before signing in (confirmable devise module). Related issue: https://github.com/tute/merit/issues/164.
