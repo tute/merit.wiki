@@ -10,7 +10,7 @@ Merit::Badge.create!(
 2- Add to `app/models/merit/badge_rules.rb`:
 
 ```ruby
-grant_on 'registrations#create', badge: 'just-registered', model_name: 'User'
+grant_on 'users/registrations#create', badge: 'just-registered', model_name: 'User'
 ```
 
 3- Override Devise `RegistrationsController`. Add in the `devise_for` call in `config/routes.rb`:
