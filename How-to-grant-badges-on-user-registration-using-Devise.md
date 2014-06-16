@@ -1,7 +1,7 @@
 1- Define the badge in `config/initializers/merit.rb`:
 
 ```ruby
-Badge.create!(
+Merit::Badge.create!(
   id: 1,
   name: 'just-registered'
 )
