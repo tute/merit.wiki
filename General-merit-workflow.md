@@ -17,9 +17,9 @@ Merit installs the following tables for the app:
 1. `merit_actions` is meant for internal merit usage. It is the log of "meritable" actions and who triggered them, so that it can then compute per action if points or a badge is to be granted to someone.
 2. `sashes` defines the Sash model, which has a one-to-one relationship with your "meritable" resources. It has some internally used methods, and it avoids join models.
 3. `badges_sashes` is a relation table between Badges and "meritable" resources. There's only one join model per app, no matter how many meritable resources it has, thanks to the `Sash` model. Sash indirection should be invisible for the application, and should not be used.
-4. `merit_score_points` holds an entry for each point granting/removing, with a `num_points` integer and an optional `log` string. They belong to `merit_scores` which is an indirection between meritable resources and points, meant to hold (still to do) different categories for which a meritable resource may be scored.
-4. It also adds new attributes on each resource: `sash_id` and `level`.
-5. `merit_activity_log` is a join model between `merit_actions`, and `badges_sashes` and `merit_score_points`, which encodes which reputation was changed per action. Through database relations one can reconstruct every change to every sash per action triggered on the app.
+4. `merit_score_points` holds an entry for each point granting/removing, with a `num_points` integer and an optional `log` string. They belong to `merit_scores` which is an indirection between meritable resources and points, which holds the different categories for which a meritable resource may be scored.
+5. It also adds new attributes on each resource: `sash_id` and `level`.
+6. `merit_activity_log` is a join model between `merit_actions`, and `badges_sashes` and `merit_score_points`, which encodes which reputation was changed per action. Through database relations one can reconstruct every change to every sash per action triggered on the app.
 
 
 ### Models diagram (~> 1.5.0)
