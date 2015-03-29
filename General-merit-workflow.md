@@ -10,7 +10,7 @@ _This is an explanation of how does merit process reputation starting from an HT
 
 [1] Reputation rules are set in the application via the DSL defined in files `rules_{badge|points|rank}_methods.rb`
 
-# What is each migration/DB-table meant for? On merit internals
+# How is each database table used?
 
 Merit installs the following tables for the app:
 
