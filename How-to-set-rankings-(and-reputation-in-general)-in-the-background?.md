@@ -75,4 +75,4 @@ Crono.perform(CheckUnprocessedMeritRulesJob).every 5.minutes #configure time as 
 
 ```
 
-**A little tip on performance**: *Use redis sorted sets to store points and rankings for each user and whenever ranking/points updates after computation use redis pub/sub to push updates in realtime without compromising on performance.*
+**A little tip on performance**: *Use redis sorted sets to store points and rankings for each user and whenever ranking/points updates after computation use redis pub/sub to push updates in realtime without compromising performance.*
