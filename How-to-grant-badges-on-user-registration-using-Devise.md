@@ -16,7 +16,7 @@ grant_on 'user/registrations#create', badge: 'just-registered', model_name: 'Use
 3- Override Devise `RegistrationsController`. Add in the `devise_for` call in `config/routes.rb`:
 
 ```ruby
-devise_for :users, controllers: { registrations: 'user/registrations' }
+devise_for :users, controllers: { registrations: 'users/registrations' }
 ```
 
 4- Add a file `app/controllers/users/registrations_controller.rb`:
