@@ -63,3 +63,5 @@ Merit::Score.top_scored(
 )
 # =>  [{"user_id"=>2, "sum_points"=>5}, {"user_id"=>1, "sum_points"=>1}, ...]
 ```
+
+See also https://github.com/merit-gem/merit/issues/242 for custom SQL to build leaderboards grouped by companies.
