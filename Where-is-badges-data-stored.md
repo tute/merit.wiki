@@ -4,7 +4,7 @@ For instance, calling `badges` on an object will return an `Ambry::Mapper`, over
 
 ### Why not store badges in the database?
 
-If badges are stored in a DB table, and app is deployed without synchronizing the badges data with the server's, it will raise an exception for badge not found, or methods called from `merit` on `nil`. Having the app rely on DB entries makes it weak and error prone. `badges` table would have to be exactly the same for all developers/instances of the app, which is awckward.
+If badges are stored in a DB table, and app is deployed without synchronizing the badges data with the server's, it will raise an exception for badge not found, or methods called from `merit` on `nil`. Having the app rely on DB entries makes it weak and error prone. `badges` table would have to be exactly the same for all developers/instances of the app, which is awkward.
 
 Badges tend to be a stable piece of information, and, as the app's stability depend on it, makes much more sense to have that data in code, sourced controlled. If you change merit rules badges you are changing code, and so you change badges data there as well.
 
