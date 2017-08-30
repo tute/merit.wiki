@@ -24,9 +24,4 @@ Merit installs the following tables for the app:
 
 ### Models diagram (~> 1.5.0)
 
-![Model diagram](http://yuml.me/diagram/scruffy;dir:LR;/class/[Merit::Action]1-L[Merit::ActivityLog], [Merit::BadgesSash]1-N[Merit::ActivityLog], [Merit::Score::Point]1-M[Merit::ActivityLog], [Merit::Sash]1-N[Merit::Score], [Merit::Score]++1-N[Merit::Score::Point], [Merit::Sash]1-N[Merit::BadgesSash], [Merit::BadgesSash]M-1[Merit::Badge], [has_merit App Model]1-1[Merit::Sash])
-
-
-### Models diagram (~> 1.4.0)
-
-![Model diagram](http://yuml.me/diagram/scruffy;dir:LR;/class/[Merit::Action], [Merit::Sash]1-N[Merit::Score], [Merit::Score]++1-N[Merit::Score::Point], [Merit::Sash]1-N[Merit::BadgesSash], [Merit::BadgesSash]M-1[Merit::Badge], [has_merit App Model]1-1[Merit::Sash])
+![Model diagram](https://yuml.me/diagram/scruffy;dir:LR;/class/[Merit::Action]1-L[Merit::ActivityLog],%20[Merit::BadgesSash]1-N[Merit::ActivityLog],%20[Merit::Score::Point]1-M[Merit::ActivityLog],%20[Merit::Sash]1-N[Merit::Score],%20[Merit::Score]++1-N[Merit::Score::Point],%20[Merit::Sash]1-N[Merit::BadgesSash],%20[Merit::BadgesSash]M-1[Merit::Badge],%20[has_merit%20App%20Model]1-1[Merit::Sash])
