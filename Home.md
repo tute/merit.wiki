@@ -1,6 +1,6 @@
 ## Common Problems
 
-- [How to grant badges on user registration using Devise](https://github.com/tute/merit/wiki/How-to-grant-badges-on-user-registration-using-Devise)
+- [How to grant badges on user registration using Devise](https://github.com/merit-gem/merit/wiki/How-to-grant-badges-on-user-using-Devise)
 - [How to show a points leaderboard](https://github.com/tute/merit/wiki/How-to-show-a-points-leaderboard)
 - [How to show last granted badges](https://github.com/tute/merit/wiki/How-to-show-last-granted-badges)
 - [How to set rankings in my meritable models in the background](https://github.com/merit-gem/merit/wiki/How-to-set-rankings-%28and-reputation-in-general%29-using-a-background-job%3F)
