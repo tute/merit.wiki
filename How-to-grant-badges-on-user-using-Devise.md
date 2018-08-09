@@ -49,8 +49,9 @@ ____
 
 2- Add to `app/models/merit/badge_rules.rb`:
 ```ruby
-grant_on 'users/confirmations#show', badge: 'your-badge-name', model_name: 'User', to: :itself
-     User.count <= 100
+# Note: long line! Be sure to scroll
+grant_on 'users/confirmations#show', badge: 'your-badge-name', model_name: 'User', to: :itself do
+  User.count <= 100
 end
 ```
 
