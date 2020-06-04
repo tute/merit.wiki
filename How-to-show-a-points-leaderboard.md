@@ -1,5 +1,7 @@
 You will need to override `Merit::Score` model adding a `top_scored` method.
 
+NOTE: if you use merit version >= 4, the superclass name has changed to work with zeitwerk. See https://github.com/merit-gem/merit/issues/343.
+
 For doing so, you can create `config/initializers/merit_scores_override.rb`
 with following contents:
 
