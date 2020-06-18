@@ -7,7 +7,7 @@ with following contents:
 
 ```ruby
 module Merit
-  class Score < ActiveRecord::Base
+  class Score
     # Meant to display a leaderboard. Accepts options :table_name (users by
     # default), :since_date (1.month.ago by default) and :limit (10 by
     # default).
