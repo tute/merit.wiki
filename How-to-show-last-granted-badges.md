@@ -7,7 +7,7 @@ with following contents:
 
 ```ruby
 module Merit
-  class BadgesSash < ActiveRecord::Base
+  class BadgesSash
     def self.last_granted(options = {})
       options[:since_date] ||= 1.month.ago
       options[:limit]      ||= 10
